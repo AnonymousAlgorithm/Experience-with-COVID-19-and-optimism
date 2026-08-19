@@ -1,0 +1,25 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+W1_Gewest     Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+NA                    1     20.00            1        20.00
+Vlaanderen            3     60.00            4        80.00
+Wallonie              1     20.00            5       100.00
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+W1_Gewest     Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Brussel               1     20.00            1        20.00
+Vlaanderen            3     60.00            4        80.00
+Wallonie              1     20.00            5       100.00
+
+  Obs  Surveyid  W1_Province   W1_Gewest  W1_Gender   W4_Gewest  W4_Gender
+-----  --------  -----------  ----------  ---------  ----------  ---------
+    1         1  10000        Vlaanderen          1  Vlaanderen          1
+    2         2  40000        Vlaanderen          2  Vlaanderen          2
+    3         3  60000        Wallonie            1  Wallonie            1
+    4         4  99999        Brussel             2  Brussel             2
+    5         5  20001        Vlaanderen          2  Vlaanderen          2
+

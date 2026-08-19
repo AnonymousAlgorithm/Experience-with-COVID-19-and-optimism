@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gewest_region_derivation",
+  "source_file": "Data manipulation and imputation",
+  "source_blob_sha": "fc3a8e4156c702c7652f31f19a0b1b27effd4394",
+  "source_commit": "2b94648c547d34c29f36d3917588c0837c1b4f2f",
+  "notes": "Region (Gewest) derivation from province code plus the backward-fill-from-later-wave pattern used repeatedly for demographics (lines 172-361 of the source). Real co.first survey data replaced with a 5-row inline mock panel shaped like the real W1_..W5_ wide layout, including one respondent missing at W1 to exercise the backfill branch."
+}

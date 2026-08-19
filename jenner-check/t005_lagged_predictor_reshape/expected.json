@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T11:50:00Z",
+  "_captured_run_id": "r_19e0ee4360f64de08ca57df995626884",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA control",
+    "NOTE: Wrote control (16 rows, 10 columns).",
+    "NOTE: PROC SORT data=control",
+    "NOTE: PROC PRINT completed: 16 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

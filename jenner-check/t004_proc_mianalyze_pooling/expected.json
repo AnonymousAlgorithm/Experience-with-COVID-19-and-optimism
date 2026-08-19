@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T11:45:00Z",
+  "_captured_run_id": "r_23ce5020407641efa232ee3506dd5432",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA fixed",
+    "NOTE: Wrote fixed (15 rows, 6 columns).",
+    "NOTE: PROC MIANALYZE Combining multiple imputation results",
+    "NOTE: ODS OUTPUT: ParameterEstimates written to 'combined'.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

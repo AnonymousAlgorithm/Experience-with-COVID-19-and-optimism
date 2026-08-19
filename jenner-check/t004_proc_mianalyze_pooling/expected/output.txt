@@ -1,0 +1,23 @@
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+TIME_SINCE_EXP 0         0.350000     0.054439     0.242970     0.457030     390.35       6.43     0.0000
+TIME_SINCE_EXP 1         0.608000     0.059281     0.491248     0.724752     250.58      10.26     0.0000
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+TIME_SINCE_EXP 0         0.000250     0.002664     0.002964     390.35     0.112630     0.101228     0.980156
+TIME_SINCE_EXP 1         0.000370     0.003070     0.003514     250.58     0.144616     0.126345     0.975354
+
+
+  Obs         Parameter  Estimate    StdErr   LCLMean   UCLMean          DF     tValue  Probt
+-----  ----------------  --------  --------  --------  --------  ----------  ---------  -----
+    1  time_since_exp 0      0.35  0.054439   0.24297   0.45703   390.35222   6.429219      0
+    2  time_since_exp 1     0.608  0.059281  0.491248  0.724752  250.580343  10.256291      0
+

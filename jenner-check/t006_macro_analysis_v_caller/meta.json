@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macro_analysis_v_caller",
+  "source_file": "Vicarious experience with lagged values control.sas.sas",
+  "source_blob_sha": "761da9f957dec07d4aea58f6dbc2b2f61a6c47e0",
+  "source_commit": "2b94648c547d34c29f36d3917588c0837c1b4f2f",
+  "notes": "The %macro analysis_v(yvar=,xvar=) parameterization and nine-call invocation pattern (three outcomes x three lag predictors) from lines 223-254. PROC MIXED/MIANALYZE body swapped for PROC MEANS (already covered by other bundles in this repo) so the macro-expansion mechanics across nine calls against one shared dataset are what's exercised. Small 6-subject inline mock panel; no real survey data used."
+}

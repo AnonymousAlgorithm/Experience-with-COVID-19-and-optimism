@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T11:55:00Z",
+  "_captured_run_id": "r_bde46ed618da4e9a9afca21579684c3a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA vicarious",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
