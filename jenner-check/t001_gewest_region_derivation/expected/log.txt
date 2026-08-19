@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA reduced
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote reduced (5 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA reduced
+
+
+NOTE: Read 5 rows from reduced.
+NOTE: Wrote reduced (5 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 5 rows from reduced.
+NOTE: Wrote final (5 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA final
+
+
+NOTE: Read 5 rows from final.
+NOTE: Wrote final (5 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

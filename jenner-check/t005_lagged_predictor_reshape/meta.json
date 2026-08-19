@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lagged_predictor_reshape",
+  "source_file": "Personal experience with lagged values control.sas",
+  "source_blob_sha": "f84df8d7c313b328276b5497a0cf120a1986e337",
+  "source_commit": "2b94648c547d34c29f36d3917588c0837c1b4f2f",
+  "notes": "The reshape-with-lag pattern from lines 53-217: each wave becomes its own output row carrying 1-, 2-, and 3-wave-lagged Control_* predictors (missing where the lag doesn't exist yet). Trimmed to two variables (Control_Infection, Control_Outcome_Pos) against a 4-subject inline mock wide panel instead of the private co.imputed_noco library. No real survey data used."
+}

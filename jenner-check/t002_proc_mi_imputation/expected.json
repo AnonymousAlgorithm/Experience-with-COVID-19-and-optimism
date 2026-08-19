@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-19T11:30:00Z",
+  "_captured_run_id": "r_8d7d29908d574f6abdfd8baefe658fac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA final",
+    "NOTE: Wrote final (10 rows, 9 columns).",
+    "NOTE: PROC MI data=final",
+    "NOTE: Output dataset imputed_noco created with 50 observations.",
+    "NOTE: PROC MI completed.",
+    "NOTE: PROC PRINT completed: 11 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

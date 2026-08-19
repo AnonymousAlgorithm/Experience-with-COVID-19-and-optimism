@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_mi_imputation",
+  "source_file": "Data manipulation and imputation",
+  "source_blob_sha": "fc3a8e4156c702c7652f31f19a0b1b27effd4394",
+  "source_commit": "2b94648c547d34c29f36d3917588c0837c1b4f2f",
+  "notes": "PROC MI with FCS DISCRIM (categorical baseline vars) / REG (continuous outcomes) split and CLASS list, matching the source's imputation step (lines 367-456). Reduced to one wave's worth of variables and a 10-row inline mock panel with deliberately missing cells so the imputation has real work to do; real survey data not used."
+}

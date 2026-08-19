@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_mianalyze_pooling",
+  "source_file": "Analysis own experience.sas",
+  "source_blob_sha": "91113a2f204b86d7fbfdc50622a240f29943ee48",
+  "source_commit": "2b94648c547d34c29f36d3917588c0837c1b4f2f",
+  "notes": "PROC MIANALYZE pooling step (Rubin's rules) from the %analysis macro (lines 264-278), same CLASS/MODELEFFECTS shape. Supplied its own inline 'fixed' dataset shaped like 5 imputations of PROC MIXED SOLUTIONF output for a one-predictor model, with fabricated (not real) parameter estimates so pooling has genuine between-imputation variance to combine."
+}
